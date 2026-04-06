@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "71750415934",
+    "firebase_url": "https://notewish-a51a3-default-rtdb.firebaseio.com",
+    "project_id": "notewish-a51a3",
+    "storage_bucket": "notewish-a51a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:71750415934:android:94654ad7b242e11d52436f",
+        "android_client_info": {
+          "package_name": "com.notewish"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaNsWfA98oZ5QW4IcJuibTieaOXrIvGCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
